@@ -1,0 +1,18 @@
+# Example YOLO detection dataset configuration.
+# Change the path to the root folder of your own annotated road dataset.
+
+path: ./road_dataset
+train: images/train
+val: images/val
+test: images/test  # Optional; remove this line if you do not have a test split.
+
+names:
+  0: car
+  1: truck
+  2: bus
+  3: motorcycle
+  4: bicycle
+  5: pedestrian
+  6: pothole
+  7: traffic_cone
+  8: ambulance
